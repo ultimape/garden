@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="420" viewBox="0 0 700 420" style="background:#1e1e24">
+  <defs>
+    <linearGradient id="soil2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9b7b58"/>
+      <stop offset="100%" stop-color="#5c4a35"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ground -->
+  <rect x="0" y="360" width="700" height="60" fill="#3d4a35"/>
+
+  <!-- Grow box cross section -->
+  <rect x="100" y="200" width="500" height="160" fill="url(#soil2)" stroke="#6b553d" stroke-width="2"/>
+  <rect x="90" y="190" width="520" height="18" fill="#a08060" rx="2"/>
+  <rect x="90" y="352" width="520" height="18" fill="#a08060" rx="2"/>
+  <rect x="90" y="200" width="18" height="160" fill="#a08060" rx="2"/>
+  <rect x="592" y="200" width="18" height="160" fill="#a08060" rx="2"/>
+
+  <!-- Soil surface -->
+  <line x1="108" y1="220" x2="592" y2="220" stroke="#b08d65" stroke-width="2"/>
+
+  <!-- Potato row -->
+  <g fill="#d4b483" stroke="#a08060" stroke-width="1">
+    <ellipse cx="300" cy="300" rx="18" ry="12"/>
+    <ellipse cx="340" cy="280" rx="16" ry="11"/>
+    <ellipse cx="280" cy="320" rx="15" ry="10"/>
+  </g>
+
+  <!-- Tool frame -->
+  <rect x="250" y="120" width="100" height="20" fill="#6a7075" rx="3"/>
+  <rect x="290" y="140" width="20" height="40" fill="#6a7075"/>
+
+  <!-- Sensor body -->
+  <rect x="260" y="110" width="30" height="14" fill="#2d2d32" rx="2"/>
+
+  <!-- Sensor rays (converging on soil surface and tuber) -->
+  <g stroke="#00e5c9" stroke-width="1.5" opacity="0.75">
+    <line x1="275" y1="124" x2="220" y2="220"/>
+    <line x1="275" y1="124" x2="275" y2="225"/>
+    <line x1="275" y1="124" x2="330" y2="220"/>
+    <line x1="275" y1="124" x2="300" y2="300" stroke-dasharray="4,3"/>
+  </g>
+
+  <!-- Rake blade -->
+  <path d="M 240 170 L 360 170 L 370 220 L 230 220 Z" fill="#7a8085" stroke="#5a6065" stroke-width="2"/>
+  <line x1="260" y1="172" x2="255" y2="218" stroke="#4a4f54" stroke-width="7"/>
+  <line x1="285" y1="172" x2="280" y2="218" stroke="#4a4f54" stroke-width="7"/>
+  <line x1="310" y1="172" x2="305" y2="218" stroke="#4a4f54" stroke-width="7"/>
+  <line x1="335" y1="172" x2="330" y2="218" stroke="#4a4f54" stroke-width="7"/>
+
+  <!-- Collection basket behind blade -->
+  <path d="M 370 170 L 400 170 L 390 220 L 360 220 Z" fill="#5a5f64" stroke="#4a4f54" stroke-width="2"/>
+
+  <!-- Dimensions / topology labels -->
+  <g font-family="monospace" font-size="12" fill="#e8e8e8">
+    <text x="50" y="215" text-anchor="end">soil surface</text>
+    <line x1="55" y1="220" x2="95" y2="220" stroke="#b08d65" stroke-width="1"/>
+
+    <text x="50" y="305" text-anchor="end">tuber target zone</text>
+    <line x1="55" y1="310" x2="260" y2="300" stroke="#d4b483" stroke-width="1"/>
+
+    <text x="450" y="145" text-anchor="start">Z carriage vertical travel</text>
+    <line x1="445" y1="150" x2="360" y2="145" stroke="#e8e8e8" stroke-width="1"/>
+
+    <text x="450" y="95" text-anchor="start" fill="#00e5c9">ultrasonic / ToF sensor</text>
+    <line x1="445" y1="100" x2="295" y2="117" stroke="#00e5c9" stroke-width="1"/>
+
+    <text x="450" y="260" text-anchor="start" fill="#7a8085">rake blade depth</text>
+    <line x1="445" y1="265" x2="375" y2="220" stroke="#7a8085" stroke-width="1"/>
+
+    <text x="450" y="340" text-anchor="start" fill="#d4b483">potato row 8" spacing</text>
+    <line x1="445" y1="345" x2="360" y2="310" stroke="#d4b483" stroke-width="1"/>
+  </g>
+
+  <!-- Depth ticks -->
+  <g stroke="#e8e8e8" stroke-width="1" opacity="0.5">
+    <line x1="608" y1="220" x2="625" y2="220"/>
+    <line x1="608" y1="300" x2="625" y2="300"/>
+    <line x1="616" y1="220" x2="616" y2="300"/>
+    <text x="630" y="265" font-family="monospace" font-size="12" fill="#e8e8e8">~80-100mm</text>
+  </g>
+</svg>

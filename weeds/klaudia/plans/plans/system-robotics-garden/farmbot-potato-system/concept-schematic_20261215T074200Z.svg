@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" style="background:#1e1e24">
+  <defs>
+    <linearGradient id="soilGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8b6f4e"/>
+      <stop offset="100%" stop-color="#5c4a35"/>
+    </linearGradient>
+    <linearGradient id="woodGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a08060"/>
+      <stop offset="50%" stop-color="#c4a47c"/>
+      <stop offset="100%" stop-color="#a08060"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Ground -->
+  <rect x="0" y="420" width="900" height="80" fill="#3d4a35"/>
+
+  <!-- Grow box -->
+  <rect x="150" y="260" width="600" height="160" fill="url(#soilGrad)" stroke="#6b553d" stroke-width="2"/>
+  <!-- Box frame front -->
+  <rect x="140" y="250" width="620" height="20" fill="url(#woodGrad)" rx="2"/>
+  <rect x="140" y="410" width="620" height="20" fill="url(#woodGrad)" rx="2"/>
+  <rect x="140" y="260" width="20" height="160" fill="url(#woodGrad)" rx="2"/>
+  <rect x="740" y="260" width="20" height="160" fill="url(#woodGrad)" rx="2"/>
+
+  <!-- Soil surface line -->
+  <line x1="160" y1="280" x2="740" y2="280" stroke="#b08d65" stroke-width="2" stroke-dasharray="6,4"/>
+
+  <!-- Potato rows (left and right) -->
+  <g fill="#d4b483" stroke="#a08060" stroke-width="1">
+    <!-- left row -->
+    <ellipse cx="310" cy="330" rx="14" ry="10"/>
+    <ellipse cx="340" cy="360" rx="15" ry="11"/>
+    <ellipse cx="285" cy="380" rx="13" ry="9"/>
+    <ellipse cx="330" cy="400" rx="14" ry="10"/>
+    <!-- right row -->
+    <ellipse cx="510" cy="335" rx="14" ry="10"/>
+    <ellipse cx="540" cy="365" rx="15" ry="11"/>
+    <ellipse cx="490" cy="385" rx="13" ry="9"/>
+    <ellipse cx="525" cy="405" rx="14" ry="10"/>
+  </g>
+
+  <!-- FarmBot gantry legs -->
+  <rect x="80" y="80" width="24" height="340" fill="#8a8f94" rx="2"/>
+  <rect x="796" y="80" width="24" height="340" fill="#8a8f94" rx="2"/>
+  <!-- Cross rail -->
+  <rect x="50" y="90" width="800" height="28" fill="#a8adb2" rx="4" filter="url(#shadow)"/>
+
+  <!-- Z-axis carriage -->
+  <rect x="410" y="74" width="80" height="60" fill="#4a90a4" rx="4" filter="url(#shadow)"/>
+  <rect x="445" y="130" width="10" height="90" fill="#6a7075"/>
+
+  <!-- Tool mount / frame -->
+  <rect x="405" y="210" width="90" height="24" fill="#6a7075" rx="3"/>
+
+  <!-- Collection basket -->
+  <path d="M 415 234 L 400 290 L 500 290 L 485 234 Z" fill="#5a5f64" stroke="#4a4f54" stroke-width="2"/>
+  <line x1="405" y1="250" x2="495" y2="250" stroke="#4a4f54" stroke-width="1"/>
+  <line x1="402" y1="270" x2="498" y2="270" stroke="#4a4f54" stroke-width="1"/>
+
+  <!-- Rake blade -->
+  <path d="M 390 290 L 520 290 L 530 340 L 380 340 Z" fill="#7a8085" stroke="#5a6065" stroke-width="2"/>
+  <!-- Tines / slots -->
+  <line x1="410" y1="292" x2="405" y2="338" stroke="#4a4f54" stroke-width="6"/>
+  <line x1="435" y1="292" x2="430" y2="338" stroke="#4a4f54" stroke-width="6"/>
+  <line x1="460" y1="292" x2="455" y2="338" stroke="#4a4f54" stroke-width="6"/>
+  <line x1="485" y1="292" x2="480" y2="338" stroke="#4a4f54" stroke-width="6"/>
+  <line x1="510" y1="292" x2="505" y2="338" stroke="#4a4f54" stroke-width="6"/>
+
+  <!-- Sensor -->
+  <rect x="435" y="195" width="30" height="16" fill="#2d2d32" rx="2"/>
+  <!-- Sensor rays -->
+  <g stroke="#00e5c9" stroke-width="1.5" opacity="0.7">
+    <line x1="450" y1="211" x2="420" y2="280"/>
+    <line x1="450" y1="211" x2="450" y2="285"/>
+    <line x1="450" y1="211" x2="480" y2="280"/>
+  </g>
+
+  <!-- Actuator / servo -->
+  <rect x="500" y="205" width="28" height="20" fill="#4a4f54" rx="2"/>
+  <circle cx="514" cy="215" r="6" fill="#2a2f34"/>
+
+  <!-- Labels -->
+  <g font-family="monospace" font-size="13" fill="#e8e8e8">
+    <text x="450" y="55" text-anchor="middle">FarmBot gantry + Z carriage</text>
+    <text x="450" y="225" text-anchor="middle" fill="#4a90a4">harvest trawl</text>
+    <text x="450" y="375" text-anchor="middle" fill="#d4b483">loose bedding + potato rows</text>
+    <text x="380" y="185" text-anchor="end" fill="#00e5c9">ultrasonic / ToF sensor</text>
+    <line x1="390" y1="190" x2="440" y2="203" stroke="#00e5c9" stroke-width="1"/>
+  </g>
+
+  <!-- Direction arrows -->
+  <g stroke="#e8e8e8" stroke-width="2" opacity="0.8">
+    <line x1="560" y1="315" x2="680" y2="315"/>
+    <polygon points="680,315 670,310 670,320" fill="#e8e8e8"/>
+    <text x="620" y="305" text-anchor="middle" font-family="monospace" font-size="12" fill="#e8e8e8">harvest pass direction</text>
+  </g>
+</svg>
