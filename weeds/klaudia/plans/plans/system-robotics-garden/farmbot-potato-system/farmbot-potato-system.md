@@ -303,7 +303,7 @@ raked and sifted mechanically, unlike native clay or compacted garden soil.
 
 ### 4.3 Mechanical concept
 
-![FarmBot potato harvester concept](/assets/images/farmbot-potato-harvester/concept-schematic_20261215T074200Z.svg)
+![FarmBot potato harvester concept](./concept-schematic_20261215T074200Z.svg)
 
 *Schematic: FarmBot gantry with a UTM-mounted harvest trawl lowered into a
 Mittleider-style grow box. The slotted rake is dragged through the loose bedding;
@@ -323,7 +323,7 @@ topology sensing.*
 
 ### 4.4 Digging topology sensing
 
-![Digging topology cross-section](/assets/images/farmbot-potato-harvester/topology-cross-section_20261215T074300Z.svg)
+![Digging topology cross-section](./topology-cross-section_20261215T074300Z.svg)
 
 *Cross-section: an ultrasonic/ToF sensor mounted on the tool frame measures the
 air gap to the bedding surface and can detect protruding tubers before the rake
@@ -433,7 +433,7 @@ must be tracked individually.
 
 ### 5.3 Station layout
 
-![Potato starter station concept](/assets/images/farmbot-potato-harvester/starter-station_20261215T074400Z.svg)
+![Potato starter station concept](./starter-station_20261215T074400Z.svg)
 
 *Schematic: three stages of a water-jar chitting station. A gantry-mounted camera
 inspects each jar daily. The vision readout decides whether a piece is still
